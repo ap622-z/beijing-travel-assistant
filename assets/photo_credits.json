@@ -1,0 +1,289 @@
+{
+  "gugong": {
+    "place": "故宫博物院",
+    "author": "Pixelflake",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "tiananmen": {
+    "place": "天安门广场",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square_(54137047250).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "guobo": {
+    "place": "中国国家博物馆",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:62684-Beijing-Tiananmen-Square_(28609003992).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "jingshan": {
+    "place": "景山公园",
+    "author": "Charlie fong冯成",
+    "source": "https://commons.wikimedia.org/wiki/File:Jingshan_park.jpg",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "beihai": {
+    "place": "北海公园",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Beihai_Park_65414.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "gongwangfu": {
+    "place": "恭王府",
+    "author": "onion83",
+    "source": "https://commons.wikimedia.org/wiki/File:Gongwangfu1.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "nanluoguxiang": {
+    "place": "南锣鼓巷",
+    "author": "Anagoria",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-09-04_Beijing_Nanluoguxiang_anagoria_23.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "yonghegong": {
+    "place": "雍和宫",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:65618-Beijing-Lama-Temple_(28098480603).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "guguanxiangtai": {
+    "place": "北京古观象台",
+    "author": "pfctdayelise",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Planetarium_-_view_from_back.JPG",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "meishuguan": {
+    "place": "中国美术馆",
+    "author": "Jackiejackie123123",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Art_Museum_of_China_facade.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wangfujing": {
+    "place": "王府井步行街",
+    "author": "Hal 0005",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Wangfujing_20170806.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dashilan": {
+    "place": "大栅栏",
+    "author": "WiNG",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashala_Enterance_2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "zhongshan": {
+    "place": "中山公园",
+    "author": "EditQ",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhongshan_Park,_Beijing_10.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "laodong": {
+    "place": "劳动人民文化宫",
+    "author": "Legolas1024",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Main_hall_of_Imperial_Ancestral_Temple.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "shoubo": {
+    "place": "首都博物馆",
+    "author": "N509FZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Capital_Museum_(20200821160736).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dongwuyuan": {
+    "place": "北京动物园",
+    "author": "N509FZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Gate_of_Beijing_Zoo_(20210219172711).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tianwenguan": {
+    "place": "北京天文馆",
+    "author": "N509FZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Planetarium_(20221112164636).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "luxun": {
+    "place": "鲁迅博物馆",
+    "author": "用心阁 at zh.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxunguju.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "fayuansi": {
+    "place": "法源寺",
+    "author": "Shizhao",
+    "source": "https://commons.wikimedia.org/wiki/File:Hall_of_Kings_of_Heaven_at_Fa_yuan_temple.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "baiyunguan": {
+    "place": "白云观",
+    "author": "Gene Zhang",
+    "source": "https://commons.wikimedia.org/wiki/File:WhiteCloudpic1.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "daguanyuan": {
+    "place": "北京大观园",
+    "author": "刻意",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_gate,_Daguanyuan.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "yuanmingyuan": {
+    "place": "圆明园遗址公园",
+    "author": "颐园新居",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuanmingyuan_Ruins_of_Dashuifa_20120715.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "xiangshan": {
+    "place": "香山公园",
+    "author": "Charlie fong冯成",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E5%B1%B1%E5%8B%A4%E6%94%BF%E6%AE%BF.jpg",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "aolinpike": {
+    "place": "北京奥林匹克公园",
+    "author": "Picrazy2",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Olympic_Green.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "niaochao": {
+    "place": "国家体育场（鸟巢）",
+    "author": "CEphoto, Uwe Aranas",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "shuilifang": {
+    "place": "国家游泳中心（水立方）",
+    "author": "Charlie fong",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "798": {
+    "place": "798艺术区",
+    "author": "Cory M. Grenier",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_798_Art_District.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "sanlitun": {
+    "place": "三里屯太古里",
+    "author": "SPLCorp",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E9%87%8C%E5%B1%AF%E5%A4%AA%E5%8F%A4%E9%87%8C%E5%8D%97%E5%8C%BA.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "chaoyangpark": {
+    "place": "朝阳公园",
+    "author": "EditQ",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaoyang_Park,_Beijing_4.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mutianyu": {
+    "place": "慕田峪长城",
+    "author": "Velatrix",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "mingtombs": {
+    "place": "明十三陵",
+    "author": "Charlie fong",
+    "source": "https://commons.wikimedia.org/wiki/File:Thirteen_tombs_entance_dagong_gate201909.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "juyongguan": {
+    "place": "居庸关长城",
+    "author": "Charlie fong",
+    "source": "https://commons.wikimedia.org/wiki/File:Juyongguanfromnorth.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "shichahai": {
+    "place": "什刹海",
+    "author": "用心阁 from zh.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Shishahai.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "kongmiao": {
+    "place": "孔庙和国子监博物馆",
+    "author": "LuxTonnerre",
+    "source": "https://commons.wikimedia.org/wiki/File:BeijingConfuciusTemple2.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "beijingfang": {
+    "place": "北京坊",
+    "author": "N509FZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Muji_Hotel_Beijing_(20201211133431).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "qianmen": {
+    "place": "前门大街",
+    "author": "poeloq",
+    "source": "https://commons.wikimedia.org/wiki/File:Qianmen_Street_2.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "zhiwuyuan": {
+    "place": "国家植物园",
+    "author": "Suiyuanjiuyou",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E6%A4%8D%E7%89%A9%E5%9B%AD%E6%B8%A9%E5%AE%A4.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tiantan": {
+    "place": "天坛公园",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_01_%28cropped%29.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "yiheyuan": {
+    "place": "颐和园",
+    "author": "xiquinhosilva",
+    "source": "https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "badaling": {
+    "place": "八达岭长城",
+    "author": "Reinhold Möller",
+    "source": "https://commons.wikimedia.org/wiki/File:Peking_Grosse_Mauer-20071019-RM-115708.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tower": {
+    "place": "故宫角楼",
+    "author": "ZhengZhou",
+    "source": "https://commons.wikimedia.org/wiki/File:Corner_Tower_of_the_Forbidden_City%2C_Beijing.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

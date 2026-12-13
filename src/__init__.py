@@ -1,0 +1,1 @@
+"""Beijing travel assistant source package."""

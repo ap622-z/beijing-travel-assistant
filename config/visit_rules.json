@@ -1,0 +1,736 @@
+{
+  "reviewed_on": "2026-12-13",
+  "places": {
+    "798": {
+      "route_sights": "工业厂房;街区艺术",
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260323_4563864.html",
+        "https://www.visitbeijing.com.cn/article/4QZbjgGNS0Z"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "园区免费开放，部分画廊周一闭馆，个别展览另购。",
+      "closed_days": "",
+      "partial_close": "周一",
+      "aliases": ["798","798艺术区"]
+    },
+    "gugong": {
+      "tags": ["中轴线"],
+      "ticket_options": [
+        {"name": "珍宝馆", "price": 10},
+        {"name": "钟表馆", "price": 10}
+      ],
+      "highlights": "太和殿等三大殿;乾清宫与内廷;御花园;珍宝馆与钟表馆（另购票）",
+      "route_sights": "太和殿等三大殿;乾清宫与内廷;御花园",
+      "access_note": "午门进，神武门或东华门出。接着去景山，建议从神武门出。",
+      "access_points": [
+        {"name": "午门", "lat": 39.91212, "lng": 116.391, "osm": "way/638156366", "use": "in"},
+        {"name": "神武门", "lat": 39.920925, "lng": 116.390574, "osm": "way/638741722", "use": "out"},
+        {"name": "东华门", "lat": 39.913706, "lng": 116.395202, "osm": "way/40343947", "use": "out"}
+      ],
+      "advance_days": 1,
+      "booking": {"days": 7, "time": "20:00", "channel": "「故宫博物院」微信小程序", "url": "https://www.dpm.org.cn/subject_booking/"},
+      "sources": [
+        "https://www.dpm.org.cn/subject_booking/",
+        "https://www.dpm.org.cn/Visit.html",
+        "https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/fwcj/jiage/ggfw1/65c1e87911a82834a8639632.html",
+        "https://intl.dpm.org.cn/visit.html",
+        "https://www.dpm.org.cn/singles_detail/259831.html",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "08:30-17:00", "price": 60, "last_entry": "16:00"},
+        {"from": "11-01", "hours": "08:30-16:30", "price": 40, "last_entry": "15:30"}
+      ],
+      "aliases": ["紫禁城", "午门", "神武门", "东华门", "珍宝馆", "钟表馆"],
+      "note": "周一通常闭馆，法定节假日除外。不售当日票。珍宝馆、钟表馆另购，成人各 10 元。"
+    },
+    "tiananmen": {
+      "tags": ["中轴线"],
+      "highlights": "人民英雄纪念碑;中轴线景观;升旗仪式（需按时段预约）;天安门城楼外观",
+      "route_sights": "人民英雄纪念碑;中轴线景观",
+      "intro": "天安门广场位于北京中轴线，北侧是天安门城楼。人民英雄纪念碑、人民大会堂和中国国家博物馆分布在广场及周边，升旗仪式需按时段预约参观。",
+      "advance_days": 1,
+      "booking": {"days": 7, "channel": "「天安门广场预约参观」小程序或管委会预约平台", "url": "https://yuyue2026.tamgw.beijing.gov.cn/web/index.html#/index"},
+      "sources": [
+        "https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202609/t20260924_4880476.html",
+        "https://xinwen.bjd.com.cn/content/s6abcd5bde4b0e42f8f0107f5.html",
+        "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566110.html",
+        "https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "05:00-22:00", "price": 0}
+      ],
+      "note": "单独参观须提前 1 至 7 天实名预约。故宫预约不能直接替代广场预约。已有国博当日预约的观众请向管委会核实入场安排。升降旗时间和节假日开放以当日公告为准。"
+    },
+    "guobo": {
+      "tags": ["中轴线"],
+      "route_sights": "古代中国基本陈列;青铜器;瓷器",
+      "access_note": "从北门观众入口按预约时段核验入馆。",
+      "booking": {"days": 7, "time": "17:00", "channel": "国家博物馆官网、微信小程序或服务号", "url": "https://pcticket.chnmuseum.cn/", "slots": ["09:00", "11:00", "13:30"]},
+      "sources": [
+        "https://www.chnmuseum.cn/zx/gbxw/202609/t20260923_282658.shtml",
+        "https://www.chnmuseum.cn/cg/",
+        "https://pcticket.chnmuseum.cn/",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "06-01", "hours": "09:00-17:30", "price": 0, "last_entry": "16:30"},
+        {"from": "11-01", "hours": "09:00-17:00", "price": 0, "last_entry": "16:00"}
+      ],
+      "aliases": ["国博"],
+      "note": "周一通常闭馆，法定节假日除外。须实名分时预约，部分特展单独收费。"
+    },
+    "jingshan": {
+      "tags": ["中轴线"],
+      "route_sights": "万春亭俯瞰故宫;中轴线景观;牡丹园",
+      "access_note": "从故宫神武门过来，建议走景山南门。",
+      "access_points": [
+        {"name": "南门", "lat": 39.922034, "lng": 116.390519, "osm": "node/1382551889"}
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_gyxx/202403/t20240329_3605792.html",
+        "https://japanese.beijing.gov.cn/specials/parktours/guidevisitors/jingshanpark/",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-21:00", "price": 2, "last_entry": "20:30"},
+        {"from": "11-01", "hours": "06:30-20:00", "price": 2, "last_entry": "19:30"}
+      ],
+      "aliases": ["景山"],
+      "note": "园内展厅开放时间短于公园开放时间。"
+    },
+    "beihai": {
+      "lake_visit": "夏季可到琼华岛东北侧的荷花湖赏荷，游船开放时可从水面看白塔。",
+      "highlights": "琼华岛白塔;九龙壁;静心斋;永安寺（另购票或联票）",
+      "combo_sights": ["永安寺", "团城"],
+      "route_sights": "湖畔眺望白塔;九龙壁",
+      "combo_route_sights": "永安寺;团城;九龙壁",
+      "combo_includes": "含团城、永安寺等开放景区",
+      "access_note": "地铁 6 号线北海北站靠近公园北门，方便接着去什刹海。",
+      "access_points": [
+        {"name": "北门", "lat": 39.931828, "lng": 116.385648, "osm": "node/1990853200"},
+        {"name": "西门", "lat": 39.921285, "lng": 116.380338, "osm": "node/1891089899"},
+        {"name": "文津街一侧", "lat": 39.921503, "lng": 116.383444, "osm": "node/1990853198"}
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/parktours/informationvisitors/focus/202609/t20260904_4850656.html",
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_732583.html",
+        "https://xinwen.bjd.com.cn/content/s67e501a3e4b068c68f11907d.html",
+        "https://japanese.beijing.gov.cn/specials/parktours/guidevisitors/beihaipark/",
+        "https://yllhj.beijing.gov.cn/ztxx/kpjd/202312/t20231222_3508028.shtml",
+        "https://japanese.beijing.gov.cn/whatson/events/tips/202607/t20260709_4753709.html",
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_gyxx/201912/t20191206_884173.html",
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_gyxx/202603/t20260315_4557331.html",
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_tzgg/202611/t20261112_4943528.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-21:00", "price": 10, "last_entry": "20:30", "core_hours": "08:00-18:00", "core_last_entry": "17:30", "combo_price": 20},
+        {"from": "11-01", "hours": "06:30-20:00", "price": 5, "last_entry": "19:30", "core_hours": "08:30-17:00", "core_last_entry": "16:30", "combo_price": 15}
+      ],
+      "aliases": ["北海", "永安寺", "静心斋", "琼华岛"],
+      "note": "按大门票估算。永安寺、静心斋、画舫斋等通常周一关闭（法定节假日除外），公园仍开放。",
+      "day_note": "按大门票估算，部分院落另购。",
+      "core_label": "永安寺等院落",
+      "partial_close": "周一",
+      "core_open_override": {"start": "2026-07-03", "end": "2026-08-31", "scope": "永安寺"}
+    },
+    "shichahai": {
+      "intro": "什刹海由前海、后海和西海组成。可以从烟袋斜街走到银锭桥，沿湖看桥影和老街，再拐进胡同，慢慢走到恭王府附近。",
+      "highlights": "银锭桥;烟袋斜街;湖畔散步;胡同与四合院",
+      "route_sights": "胡同漫步;银锭桥;烟袋斜街",
+      "aliases": ["银锭桥", "后海", "烟袋斜街"],
+      "access_note": "可在前海与后海交界的银锭桥附近会合，沿湖散步。",
+      "access_points": [
+        {"name": "银锭桥", "lat": 39.937612, "lng": 116.387176, "osm": "way/816148132", "use": "meet"}
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html",
+        "https://tyj.beijing.gov.cn/bjsports/ztzl/tywhxxlyyzlxtj/tblx/10902463/index.html",
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/lsmy2/202206/t20220620_2746571.shtml"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "湖畔公共区域免费，游船、商业消费等另计。"
+    },
+    "gongwangfu": {
+      "route_sights": "福字碑;西洋门;大戏楼",
+      "access_note": "从前海西街一侧前往博物馆正门，现场按参观指引入馆。",
+      "access_points": [
+        {"name": "正门", "lat": 39.934270, "lng": 116.380301, "osm": "node/13525709626"}
+      ],
+      "booking": {"days": 10, "time": "20:00", "channel": "恭王府博物馆购票网站或微信公众号", "url": "https://web.pgm.org.cn/"},
+      "sources": [
+        "https://www.pgm.org.cn/pgm/pwfw/202307/3cbdbeee2c9d4c6584c6a8afbab7b21a.shtml",
+        "https://www.pgm.org.cn/pgm/daolan/daolan.shtml",
+        "https://www.pgm.org.cn/pgm/zxly/gzly.shtml"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "08:30-17:00", "price": 40, "last_entry": "16:10"}
+      ],
+      "aliases": ["恭王府博物馆"],
+      "note": "16:00 停止售票。周一通常闭馆，法定节假日除外。"
+    },
+    "nanluoguxiang": {
+      "access_note": "从南锣鼓巷站出站后，可约在巷子南端附近会合。",
+      "access_points": [
+        {"name": "南侧巷口", "lat": 39.932149, "lng": 116.39683, "osm": "node/4315893490", "use": "meet"}
+      ],
+      "route_sights": "胡同肌理;文创小店;北京小吃",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/101328"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "街巷全天可步行，沿街店铺各有营业时间。"
+    },
+    "tiantan": {
+      "tags": ["中轴线"],
+      "highlights": "祈年殿、回音壁与圜丘（古建区另计）;古柏群;长廊",
+      "combo_sights": ["祈年殿", "圜丘", "回音壁", "皇穹宇"],
+      "route_sights": "古柏群;长廊",
+      "combo_route_sights": "祈年殿;回音壁;圜丘",
+      "combo_includes": "含祈年殿、回音壁、圜丘",
+      "access_note": "从东门进可沿长廊前往祈年殿，也可从南门进。",
+      "access_points": [
+        {"name": "东门", "lat": 39.882485, "lng": 116.413609, "osm": "way/1358102358"},
+        {"name": "南门", "lat": 39.873213, "lng": 116.407116, "osm": "way/43918406"}
+      ],
+      "sources": [
+        "https://s.visitbeijing.com.cn/index.php/attraction/101409",
+        "https://english.beijing.gov.cn/12345hotline/faqs/all/202611/t20261125_4957922.html",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202408/t20240808_3769005.html",
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_gyxx/202311/t20231115_3302035.html",
+        "https://japanese.beijing.gov.cn/specials/strollthroughbeijing/ajourneyalongthecentralaxis/202611/t20261102_4928361.html",
+        "https://japanese.beijing.gov.cn/whatson/events/tips/202607/t20260709_4753709.html",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-22:00", "price": 15, "last_entry": "21:00", "core_hours": "08:00-18:00", "core_last_entry": "17:30", "combo_price": 34, "combo_last_entry": "16:30"},
+        {"from": "11-01", "hours": "06:30-22:00", "price": 10, "last_entry": "21:00", "core_hours": "08:00-17:00", "core_last_entry": "16:30", "combo_price": 28}
+      ],
+      "aliases": ["祈年殿", "圜丘", "回音壁"],
+      "partial_close": "周一",
+      "note": "大门票仅含公园。祈年殿、回音壁、圜丘等古建通常周一关闭，法定节假日除外，公园仍开放。",
+      "day_note": "大门票仅含公园，参观祈年殿等古建需另购票或选联票。",
+      "core_label": "古建区",
+      "core_open_override": {"start": "2026-07-03", "end": "2026-08-31", "scope": "祈年殿"}
+    },
+    "yonghegong": {
+      "access_note": "可在雍和宫南侧照壁附近会合，按现场指引入内。",
+      "access_points": [
+        {"name": "南侧照壁", "lat": 39.943667, "lng": 116.411047, "osm": "node/5166623321", "use": "meet"}
+      ],
+      "route_sights": "万福阁弥勒大佛;法轮殿;唐卡与佛像",
+      "intro": "雍和宫原为雍正皇帝登基前的府邸，乾隆年间改为藏传佛教寺院。万福阁内的弥勒大佛、殿内唐卡与造像是主要看点。",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/117887"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "09:00-17:00", "price": 25, "last_entry": "16:30"},
+        {"from": "11-01", "hours": "09:00-16:30", "price": 25, "last_entry": "16:00"}
+      ]
+    },
+    "kongmiao": {
+      "route_sights": "大成殿;进士题名碑;辟雍",
+      "access_note": "会合点设在国子监街的孔庙门前，具体出入口按现场指引。",
+      "access_points": [
+        {"name": "孔庙门前", "lat": 39.944122, "lng": 116.408347, "osm": "node/3750252025", "use": "meet"}
+      ],
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/117801"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-17:00", "price": 30, "last_entry": "16:30"}
+      ],
+      "note": "周一通常闭馆，节假日安排以馆方公告为准。"
+    },
+    "guguanxiangtai": {
+      "route_sights": "古天文仪器;明代城墙遗址;天文历史展览",
+      "sources": [
+        "https://www.bjp.org.cn/ggxt/index.shtml",
+        "https://www.visitbeijing.com.cn/article/4Pn8hGY5yhu",
+        "https://webchar.bjp.org.cn/planetarium-mobel/indexGuTai.html"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-16:30", "price": 20, "last_entry": "16:00"}
+      ],
+      "closed_days": "周二",
+      "reservation_required": "建议",
+      "note": "周二通常闭馆，法定节假日除外。现场购票受剩余名额限制。"
+    },
+    "meishuguan": {
+      "route_sights": "美术馆建筑;近现代中国画;油画与版画",
+      "booking": {"days": 7, "time": "16:00", "channel": "中国美术馆官网、微信小程序或服务号", "url": "https://www.namoc.cn/namoc/zxyy/gryy.shtml"},
+      "sources": [
+        "https://www.namoc.cn/namoc/cgzn/202507/a737a2697fed43f9a68637767dc0c54e.shtml",
+        "https://s.visitbeijing.com.cn/attraction/101747",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202609/t20260923_4877457.html"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-17:00", "price": 0, "last_entry": "16:00"}
+      ],
+      "note": "常设展免费预约，部分特展单独收费。周一通常闭馆，法定节假日除外。"
+    },
+    "wangfujing": {
+      "access_note": "可在步行街上的张秉贵像附近会合，沿街逛老字号。",
+      "access_points": [
+        {"name": "张秉贵像", "lat": 39.912093, "lng": 116.404795, "osm": "node/9939207543", "use": "meet"}
+      ],
+      "intro": "王府井大街串起北京市百货大楼、东安市场和老字号店铺。逛步行街时可以留意沿街不同年代的建筑，商场和街区各有自己的营业时间。",
+      "highlights": "步行街;老字号店铺;北京市百货大楼;东安市场",
+      "route_sights": "步行街;老字号店铺",
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/gqrd/202410/t20241018_3922906.html",
+        "https://s.visitbeijing.com.cn/attraction/101739"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "步行街全天开放，商店和餐厅的营业时间各不相同。",
+      "aliases": ["王府井"]
+    },
+    "qianmen": {
+      "tags": ["中轴线"],
+      "route_sights": "正阳门;老字号店铺;中轴线景观",
+      "location": {"osm": "way/9779112", "lat": 39.893709, "lng": 116.391928, "note": "按前门大街步行段定位。"},
+      "sources": [
+        "https://s.visitbeijing.com.cn/index.php/attraction/117843",
+        "https://www.beijing.gov.cn/zhengce/zhengcefagui/202301/W020230130329977849629.pdf#page=136"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "步行街免费，商店、剧场和餐厅各有营业时间。",
+      "aliases": ["前门"]
+    },
+    "dashilan": {
+      "route_sights": "老字号;胡同商业街;传统建筑",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4SpZqv7gnTK"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "街道免费，店铺和剧场各有营业时间。"
+    },
+    "beijingfang": {
+      "highlights": "劝业场;书店;街区建筑;前门夜景",
+      "route_sights": "劝业场;书店;街区建筑",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/sy/whkb/201903/t20190307_1865406.html",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202507/t20250724_4156421.html",
+        "https://www.visitbeijing.com.cn/article/4GqtDh2m6zY"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "免费和全天时段仅指街巷步行，书店、展览及剧场各有开门时间和收费安排。",
+      "scope_note": "街区通行时间为估算，店铺以各自公告为准",
+      "confidence": "estimate"
+    },
+    "zhongshan": {
+      "tags": ["中轴线"],
+      "route_sights": "社稷坛五色土;古柏;兰亭八柱",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/ticketing/index.html",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-21:00", "price": 3, "last_entry": "20:30"},
+        {"from": "06-01", "hours": "06:00-22:00", "price": 3, "last_entry": "21:00"},
+        {"from": "09-01", "hours": "06:00-21:00", "price": 3, "last_entry": "20:30"},
+        {"from": "11-01", "hours": "06:30-20:00", "price": 3, "last_entry": "19:30"}
+      ],
+      "note": "使用平日门票，春季花展等活动期间票价可能调整。"
+    },
+    "laodong": {
+      "tags": ["中轴线"],
+      "route_sights": "古柏群;太庙建筑外观",
+      "intro": "劳动人民文化宫位于天安门东侧，原为明清太庙。古柏环抱太庙享殿，可在这里了解皇家祭祀建筑的布局。",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/118001",
+        "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:30-20:00", "price": 2, "last_entry": "19:30", "core_hours": "09:00-17:00"},
+        {"from": "11-01", "hours": "07:00-18:00", "price": 2, "last_entry": "17:30", "core_hours": "09:00-17:00"}
+      ],
+      "partial_close": "周一",
+      "note": "仅含入园。太庙古建区通常周一关闭（法定节假日除外），中华和钟展另购。",
+      "day_note": "仅含入园，中华和钟展另购。",
+      "core_label": "太庙古建区"
+    },
+    "shoubo": {
+      "route_sights": "北京历史陈列;老北京民俗;瓷器精品",
+      "sources": [
+        "https://www.capitalmuseum.org.cn/visit",
+        "https://capitalmuseum.org.cn/news/6f5b571224214a1fa2c5019cea051080"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-17:00", "price": 0, "last_entry": "16:00"}
+      ],
+      "closed_days": "周二",
+      "reservation_required": "否",
+      "aliases": ["首博"],
+      "note": "个人参观免预约，持有效身份证件从北门安检登记。周二闭馆。"
+    },
+    "dongwuyuan": {
+      "access_note": "可在动物园站西北侧会合，步行至动物园南门。天文馆在路对面，请按现场指引过街。",
+      "access_points": [
+        {"name": "动物园站西北侧", "lat": 39.937309, "lng": 116.332015, "osm": "node/910168396", "use": "meet"}
+      ],
+      "highlights": "大熊猫馆（另购票或联票）;金丝猴;水禽湖",
+      "combo_sights": ["大熊猫馆", "熊猫馆", "大熊猫", "熊猫"],
+      "route_sights": "金丝猴;水禽湖",
+      "combo_route_sights": "大熊猫馆;金丝猴;水禽湖",
+      "core_label": "大熊猫馆",
+      "combo_includes": "含大熊猫馆单次入场",
+      "aliases": ["动物园"],
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/parks/202603/t20260320_4562537.html",
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_732962.html",
+        "https://english.beijing.gov.cn/specials/parktours/guidevisitors/beijingzoo/overview/202301/t20230112_2897183.html",
+        "https://korean.beijing.gov.cn/specials/parktours/guidevisitors/beijingzoo/",
+        "https://gygl.beijing.gov.cn/xxgk/xxgk_tzgg/202607/t20260715_4763706.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "07:30-18:00", "price": 15, "core_hours": "08:00-18:00", "combo_price": 19},
+        {"from": "11-01", "hours": "07:30-17:00", "price": 10, "core_hours": "08:00-17:00", "combo_price": 14}
+      ],
+      "note": "大门票不含大熊猫馆，可另购熊猫馆门票或选联票。"
+    },
+    "tianwenguan": {
+      "access_note": "出动物园站 D 口后步行至北京天文馆，动物园在路对面，请按现场指引过街。",
+      "access_points": [
+        {"name": "动物园站西南侧", "lat": 39.936495, "lng": 116.331575, "osm": "node/1364282700", "use": "meet"}
+      ],
+      "aliases": ["天文馆", "天象厅", "数字宇宙剧场", "球幕", "宇宙剧场"],
+      "ticket_options": [
+        {"name": "天象厅", "price": 45, "aliases": ["球幕"]},
+        {"name": "宇宙剧场", "price": 45, "aliases": ["数字宇宙剧场"]},
+        {"name": "3D剧场", "price": 30},
+        {"name": "4D剧场", "price": 30}
+      ],
+      "options_include_entry": true,
+      "booking": {"days": 2, "channel": "「北京天文馆」微信公众号", "url": "https://www.bjp.org.cn/cgzn/pwxx/index.shtml"},
+      "intro": "北京天文馆的展厅介绍地球、太阳系和银河系等天文知识。想看球幕演示可以关注 A 馆天象厅，B 馆还有数字宇宙剧场。剧场需按场次单独购票。",
+      "highlights": "天文展览;A 馆球幕天象厅（另购票）;B 馆数字宇宙剧场（另购票）",
+      "ticket_label": "展厅票",
+      "route_sights": "天文展览;科普展项",
+      "sources": [
+        "https://wwj.beijing.gov.cn/bjww/362771/362772/545775/index.html",
+        "https://www.bjp.org.cn/cgzn/ylzn/index.shtml",
+        "https://www.bjp.org.cn/cgzn/pwxx/index.shtml",
+        "https://www.bjp.org.cn/style/img/cgzn/p.png",
+        "https://www.visitbeijing.com.cn/article/4Pn8hGY5yhu"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-16:30", "price": 10, "last_entry": "16:00"}
+      ],
+      "closed_days": "周二",
+      "note": "展厅票不含剧场。天象厅和宇宙剧场成人票各 45 元，3D、4D 剧场各 30 元，持当日有效剧场票可免费参观展厅。周二通常闭馆，法定节假日除外。"
+    },
+    "luxun": {
+      "route_sights": "鲁迅故居;生平陈列;手稿文献",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/120369"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-17:00", "price": 0, "last_entry": "16:30"}
+      ],
+      "reservation_required": "否",
+      "note": "此处指阜成门内的鲁迅博物馆馆区，周一闭馆。"
+    },
+    "fayuansi": {
+      "access_note": "正门在寺院南侧，进寺后向北参观。",
+      "access_points": [
+        {"name": "正门", "lat": 39.882907, "lng": 116.363888, "osm": "node/10856003821"}
+      ],
+      "route_sights": "古建筑;唐代寺院历史",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4QZZ3EOwlGP"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "08:30-16:00", "price": 0, "last_entry": "15:30"}
+      ],
+      "note": "农历初一、十五可能提前开放。"
+    },
+    "baiyunguan": {
+      "route_sights": "道教建筑;窝风桥;摸石猴",
+      "location": {"osm": "way/232729444", "lat": 39.899502, "lng": 116.337761, "note": "按白云观院落范围定位。"},
+      "sources": [
+        "https://english.beijing.gov.cn/specials/strollthroughbeijing/templesandancientpagodas/202611/t20261111_4941476.html"
+      ],
+      "periods": [
+        {"from": "05-01", "hours": "08:30-17:00", "price": 10, "last_entry": "16:30"},
+        {"from": "10-01", "hours": "08:30-16:30", "price": 10, "last_entry": "16:00"}
+      ]
+    },
+    "daguanyuan": {
+      "route_sights": "怡红院;潇湘馆;红楼梦主题",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/101918"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "07:30-18:00", "price": 40},
+        {"from": "11-01", "hours": "07:30-17:00", "price": 40}
+      ],
+      "note": "闭园前半小时开始静园，请预留离园时间。"
+    },
+    "yiheyuan": {
+      "lake_visit": "赏荷可看西堤、耕织图和谐趣园水面，昆明湖游船按季节和天气运营。",
+      "highlights": "昆明湖;十七孔桥;长廊;佛香阁与苏州街（另购票或联票）",
+      "combo_sights": ["佛香阁", "苏州街", "德和园", "颐和园博物馆"],
+      "route_sights": "长廊;昆明湖;十七孔桥",
+      "combo_route_sights": "佛香阁;德和园;苏州街;长廊",
+      "combo_includes": "含佛香阁、苏州街、德和园等园中园",
+      "access_note": "东宫门靠近仁寿殿，坐地铁 4 号线也可从北宫门进园。",
+      "access_points": [
+        {"name": "东宫门", "lat": 39.996676, "lng": 116.275596, "osm": "node/3485506925"},
+        {"name": "北宫门", "lat": 40.001042, "lng": 116.268008, "osm": "way/43977861"},
+        {"name": "西门", "lat": 39.985919, "lng": 116.258212, "osm": "node/563686216"}
+      ],
+      "sources": [
+        "https://japanese.beijing.gov.cn/specials/parktours/guidevisitors/summerpalace/overview/202301/t20230113_2899841.html",
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_732237.html",
+        "https://japanese.beijing.gov.cn/specials/parktours/guidevisitors/summerpalace/overview/202301/t20230113_2899842.html",
+        "https://data.beijing.gov.cn/zyml/wnkfsj/63f3ccb5324d460091913b8d818686d7.htm",
+        "https://yllhj.beijing.gov.cn/ztxx/kpjd/202312/t20231222_3508035.shtml",
+        "https://japanese.beijing.gov.cn/whatson/events/tips/202607/t20260709_4753709.html",
+        "https://yllhj.beijing.gov.cn/ztxx/jhgm/202607/t20260728_4795065.shtml",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261030_4924848.html"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-20:00", "price": 30, "last_entry": "19:00", "core_hours": "08:00-18:00", "core_last_entry": "17:30", "combo_price": 60},
+        {"from": "11-01", "hours": "06:30-19:00", "price": 20, "last_entry": "18:00", "core_hours": "08:30-17:00", "core_last_entry": "16:30", "combo_price": 50}
+      ],
+      "note": "按大门票估算。佛香阁、德和园、颐和园博物馆、苏州街等通常周一关闭（法定节假日除外），公园仍开放，部分景点另购。",
+      "day_note": "按大门票估算，佛香阁等景点另购或选联票。",
+      "core_label": "佛香阁等园中园",
+      "partial_close": "周一",
+      "core_open_override": {"start": "2026-07-03", "end": "2026-08-31", "scope": "佛香阁、排云殿"},
+      "aliases": ["佛香阁", "昆明湖", "苏州街", "德和园"]
+    },
+    "yuanmingyuan": {
+      "lake_visit": "赏荷可从绮春园宫门或长春园东门入园，游船是否开放请先看当日公告。",
+      "highlights": "福海;西洋楼与大水法遗址（另购票或通票）;全景模型展（另购票或通票）",
+      "combo_sights": ["西洋楼遗址", "西洋楼", "大水法遗址", "大水法", "全景模型展"],
+      "route_sights": "福海;园林遗址",
+      "combo_route_sights": "西洋楼与大水法;全景模型展;福海",
+      "combo_name": "通票",
+      "combo_includes": "含西洋楼遗址、全景模型展",
+      "core_label": "全景模型展",
+      "aliases": ["西洋楼遗址", "西洋楼", "大水法遗址", "大水法"],
+      "access_note": "可从南门入园，经三园交界处前往西洋楼遗址。",
+      "access_points": [
+        {"name": "南门", "lat": 39.999386, "lng": 116.306417, "osm": "node/288642345"},
+        {"name": "东门", "lat": 40.012217, "lng": 116.311816, "osm": "node/494772207"}
+      ],
+      "sources": [
+        "https://www.yuanmingyuanpark.cn/",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261111_4942064.html",
+        "https://english.beijing.gov.cn/specials/strollthroughbeijing/imperialgardens/202611/t20261110_4940017.html",
+        "https://yllhj.beijing.gov.cn/ztxx/bjhx/gssd/201606/t20160629_118105.shtml"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-21:00", "price": 10, "last_entry": "19:00", "core_hours": "07:00-19:00", "combo_price": 25},
+        {"from": "11-01", "hours": "06:30-19:30", "price": 10, "last_entry": "17:30", "core_hours": "07:00-17:30", "combo_price": 25}
+      ],
+      "note": "现场售票从 07:00 开始。西洋楼遗址单购 15 元，全景模型展单购 10 元，也可选通票。"
+    },
+    "xiangshan": {
+      "route_sights": "香炉峰;山林步道",
+      "access_note": "可从东门或北门进入，登山时间请单独留足。",
+      "access_points": [
+        {"name": "东门", "lat": 39.989792, "lng": 116.190495, "osm": "node/905117414"},
+        {"name": "北门", "lat": 39.994385, "lng": 116.188505, "osm": "node/5652854477"}
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/tsfw/tsfw_sjfb/ylfw/202508/t20250806_4167544.html",
+        "https://yllhj.beijing.gov.cn/ztxx/kpjd/202312/t20231222_3508036.shtml"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-19:30", "price": 10, "last_entry": "18:30"},
+        {"from": "11-16", "hours": "06:00-19:00", "price": 5, "last_entry": "18:00"}
+      ],
+      "aliases": ["香山"],
+      "note": "按大门票估算，园中园和索道另购。"
+    },
+    "zhiwuyuan": {
+      "route_sights": "樱桃沟;专类花园",
+      "location": {"osm": "relation/8758747", "lat": 40.001842, "lng": 116.201339, "note": "图谱按国家植物园北园范围定位，行程按北园东南门估算。"},
+      "access_note": "从北园东南门入园，可沿中轴路前往樱桃沟。",
+      "access_points": [
+        {"name": "北园东南门", "lat": 39.992715, "lng": 116.209229, "osm": "node/2274622931"}
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/tsfw/tsfw_sjfb/ylfw/202508/t20250806_4167544.html",
+        "https://english.beijing.gov.cn/specials/parktours/guidevisitors/nationalbotanicalgarden/",
+        "https://english.beijing.gov.cn/travellinginbeijing/parks/202603/t20260320_4562536.html",
+        "https://yllhj.beijing.gov.cn/ztxx/kpjd/202312/t20231222_3508032.shtml"
+      ],
+      "periods": [
+        {"from": "03-16", "hours": "06:00-21:00", "price": 10, "last_entry": "20:00"},
+        {"from": "11-16", "hours": "06:30-19:00", "price": 10, "last_entry": "18:00"}
+      ],
+      "note": "开放时段按北园，南园及温室较早结束。预算按南北园全价票计算，单独北园平日 5 元，温室等另计。"
+    },
+    "aolinpike": {
+      "route_sights": "中轴线景观;奥运场馆外观",
+      "aliases": ["奥林匹克中心区", "奥体公园", "奥园"],
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/zwzt/2026smdhybs/2026xlft/202601/t20260123_4459674.html",
+        "https://www.beijing.gov.cn/ywdt/gzdt/202410/t20241030_3930711.html"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "00:00-24:00", "price": 0}
+      ],
+      "note": "仅指奥林匹克中心区公共空间，可在外面看鸟巢和水立方。奥林匹克森林公园和各场馆另有时段，进入场馆需另购票，活动期间可能限行。"
+    },
+    "niaochao": {
+      "ticket_label": "全景参观票",
+      "route_sights": "钢结构建筑;奥运历史",
+      "sources": [
+        "https://www.n-s.cn/newsInfo_d3f8c7319f044ce39fd6450a28a9d472.html",
+        "https://www.n-s.cn/en/article_9aaad1dffa21419485c6d7b046b62ce4.html",
+        "https://www.n-s.cn/",
+        "https://s.visitbeijing.com.cn/attraction/118017"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "10:00-18:00", "price": 100, "last_entry": "17:00"}
+      ],
+      "note": "按场馆官网全景参观票和 2026 年 12 月 7 日起的淡季时段估算。旺季、赛事和演出日以最新公告为准。只看外观可选免费的奥林匹克中心区。",
+      "scope_note": "所列为全景参观票，活动日和旺季时段可能变化",
+      "confidence": "estimate"
+    },
+    "shuilifang": {
+      "ticket_label": "参观票",
+      "route_sights": "膜结构建筑;双奥场馆",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/118018"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "09:00-18:00", "price": 30}
+      ],
+      "note": "按场馆参观票估算，游泳和水上项目另计。活动期间请核对场馆通知。"
+    },
+    "sanlitun": {
+      "highlights": "街巷建筑;品牌旗舰店;公共广场;餐饮与购物",
+      "route_sights": "开放街区;潮流店铺",
+      "access_note": "南区、北区和西区分布在不同街块，可约在南区附近会合。",
+      "access_points": [
+        {"name": "南区", "lat": 39.933559, "lng": 116.448191, "osm": "way/127291184", "use": "meet"}
+      ],
+      "sources": [
+        "https://www.swireproperties.com/en/portfolio/current-developments/taikoo-li-sanlitun/",
+        "https://r.visitbeijing.com.cn/attraction/96"
+      ],
+      "periods": [
+        {"from": "01-01", "hours": "11:00-22:00", "weekend_hours": "10:00-22:00", "price": 0}
+      ],
+      "intro": "三里屯太古里是朝阳区的开放式商业街区，南北街巷串起品牌旗舰店、餐厅与公共广场，适合逛街和观察当代建筑。",
+      "note": "按常见购物时段估算，进入街区无需门票。各店实际营业时间不同。",
+      "scope_note": "商铺营业时间为参考时段",
+      "confidence": "estimate"
+    },
+    "chaoyangpark": {
+      "route_sights": "湖景;草坪;城市绿道",
+      "access_note": "可在西二门或东一门附近会合，活动期间请核对门区通行安排。",
+      "access_points": [
+        {"name": "西二门", "lat": 39.938243, "lng": 116.468998, "osm": "way/232112607", "use": "meet"},
+        {"name": "东一门", "lat": 39.952011, "lng": 116.482530, "osm": "way/232112605", "use": "meet"}
+      ],
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/101910"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:00-22:00", "price": 0, "last_entry": "21:00"},
+        {"from": "11-01", "hours": "06:00-21:00", "price": 0, "last_entry": "20:00"}
+      ],
+      "aliases": ["北京朝阳公园"],
+      "note": "公园入园免费，游乐项目另计。"
+    },
+    "badaling": {
+      "ticket_label": "日场票",
+      "access_note": "步行登城可先到关城广场，索道购票入口另设。",
+      "access_points": [
+        {"name": "关城广场", "lat": 40.354057, "lng": 116.006887, "osm": "way/1248733434", "use": "meet"}
+      ],
+      "route_sights": "长城城墙;敌楼;好汉坡",
+      "sources": [
+        "https://www.badaling.cn/website/pc/index.html",
+        "https://www.beijing.gov.cn/fuwu/lqfw/ztzl/jrfw/shrl/202407/t20240725_3758812.html",
+        "https://s.visitbeijing.com.cn/attraction/101406"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "06:30-17:30", "price": 40, "last_entry": "16:30"},
+        {"from": "11-01", "hours": "07:30-16:30", "price": 35, "last_entry": "16:00"}
+      ],
+      "aliases": ["八达岭"],
+      "reservation_required": "建议",
+      "note": "按日场大门票估算，可实名预约或现场购票。索道、缆车另购，末班时间可能早于闭园时间。"
+    },
+    "mutianyu": {
+      "access_note": "服务区摆渡车站至长城检票口约 3 公里，请预留接驳时间。",
+      "access_points": [
+        {"name": "景区售票处", "lat": 40.41643, "lng": 116.537896, "osm": "way/543906945", "use": "meet"}
+      ],
+      "route_sights": "山脊长城;敌楼",
+      "intro": "慕田峪长城位于怀柔区，植被茂密，城墙沿山脊起伏，可乘缆车上下，适合拍摄长城全景。",
+      "booking": {"days": 30, "channel": "慕田峪长城景区官网", "url": "https://www.mutianyugreatwall.com/"},
+      "sources": [
+        "https://www.mutianyugreatwall.com/",
+        "https://s.visitbeijing.com.cn/attraction/101414",
+        "https://me.mutianyugreatwall.com/cnInformation"
+      ],
+      "periods": [
+        {"from": "03-16", "hours": "07:30-18:00", "price": 40, "last_entry": "17:30", "weekend_hours": "07:30-18:30", "weekend_last_entry": "18:00"},
+        {"from": "11-16", "hours": "08:00-17:30", "price": 40, "last_entry": "17:00"}
+      ],
+      "aliases": ["慕田峪"],
+      "note": "实名预约购票，闭园前 1 小时停止售票。服务区至检票口约 3 公里，请在游览时段中预留接驳时间。缆车、滑道及摆渡车另购。"
+    },
+    "mingtombs": {
+      "highlights": "定陵地宫;明代陵寝格局;长陵与神道（分别购票）",
+      "ticket_label": "定陵门票",
+      "access_note": "行程按参观定陵安排，可在定陵游客服务中心附近会合。去其他陵寝需另留交通时间。",
+      "access_points": [
+        {"name": "定陵游客服务中心", "lat": 40.292501, "lng": 116.221219, "osm": "way/1328855334", "use": "meet"}
+      ],
+      "route_sights": "定陵地宫;明代陵寝制度",
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/101416",
+        "https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/fwcj/jiage/ggfw1/65c1e87911a82834a8639632.html",
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/zrlgy/zrlgy2/202206/t20220620_2746806.shtml"
+      ],
+      "periods": [
+        {"from": "04-01", "hours": "08:00-17:30", "price": 60},
+        {"from": "11-01", "hours": "08:30-17:00", "price": 40}
+      ],
+      "aliases": ["定陵", "长陵", "昭陵", "长陵神路"],
+      "note": "仅估算定陵单点门票。长陵旺季 45 元、淡季 30 元，昭陵和神道分别为旺季 30 元、淡季 20 元，各处单独收费。"
+    },
+    "juyongguan": {
+      "route_sights": "居庸关城楼;山脊长城;云台",
+      "access_note": "按居庸关长城景区正门附近估算，各登城口开放时段有差异。",
+      "access_points": [
+        {"name": "景区正门", "lat": 40.286212, "lng": 116.069480, "osm": "node/11522842807"}
+      ],
+      "sources": [
+        "https://s.visitbeijing.com.cn/attraction/101490"
+      ],
+      "periods": [
+        {"from": "03-16", "hours": "06:30-18:00", "price": 40, "last_entry": "17:30"},
+        {"from": "04-01", "hours": "06:30-18:00", "price": 45, "last_entry": "17:30"},
+        {"from": "10-08", "hours": "08:30-17:00", "price": 45, "last_entry": "16:30"},
+        {"from": "11-01", "hours": "08:30-17:00", "price": 40, "last_entry": "16:30"}
+      ],
+      "note": "按 1 号和 3 号入口时段估算，2 号和 4 号入口开放时间较短。"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>北京一日游 · 三份随身行程</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f2;color:#1b302e;font:16px/1.68 "Microsoft YaHei","PingFang SC",sans-serif}
+main{width:min(1320px,93%);margin:auto;padding:26px 0 60px}
+header,.brand,.meta,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{border-bottom:1px solid #d9dfd9;padding-bottom:20px}
+.brand,h1,h2{font-family:"Songti SC",SimSun,serif;font-weight:700}
+.brand{font-size:22px}.brand i{background:#a73525;color:white;font:normal 25px/38px SimSun,serif;border:3px double;border-radius:10px;width:44px;text-align:center}
+a,summary{color:#135f55;cursor:pointer}a{text-underline-offset:4px}
+header a{font-size:14px;text-decoration:none}
+h1{letter-spacing:.03em;font-size:clamp(28px,3.2vw,42px);margin:32px 0 5px;line-height:1.38}
+p{margin:0;color:#475d58}
+.intro{font-size:15px;margin-bottom:26px}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.7vw,28px);align-items:start}
+article{border:1px solid #dce4de;border-radius:19px;overflow:hidden;background:#fff;box-shadow:0 10px 22px #0d3b3309}
+.summary{padding:23px 22px 14px}.meta{font-size:14px;color:#195e54}.meta span{color:#a63221;font-weight:700}
+h2{margin:11px 0 9px;font-size:clamp(19px,1.65vw,23px);line-height:1.45}
+.summary p{font-size:14px;min-height:5.04em}
+.actions{padding:0 22px 21px;gap:10px}.actions a{border:1px solid #cedad5;border-radius:9px;padding:8px 3px;flex:1;text-align:center;font-size:14px;text-decoration:none;font-weight:600}
+.actions a+a{background:#165d53;color:white;border-color:#165d53;flex:1.3}
+.actions a:hover{background:#0d403c;color:white}
+article button{display:block;padding:0;border:0;width:100%;cursor:zoom-in;background:none}
+img{display:block;width:100%}
+dialog{background:#f9f8f4;padding:0;border:0;width:min(96vw,720px);border-radius:14px;max-height:93dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#071e1bc2}
+dialog form{position:sticky;top:0;height:0;text-align:right;padding:0 12px}
+dialog button{border-radius:20px;font:14px/32px sans-serif;color:#fff;cursor:pointer;background:#172c2dd9;margin-top:12px;padding:0 16px;border:1px solid #ffffff59}
+footer{padding:22px 0;margin-top:32px;border-top:1px solid #d8e0d7;color:#586a66;font-size:14px}
+details{margin-top:12px}nav{display:none}
+@media(max-width:970px){
+main{width:min(94%,580px);padding-top:16px}
+section{grid-template-columns:1fr;gap:24px}
+.summary p{min-height:auto}.brand{font-size:19px;gap:7px}
+header{padding-bottom:13px}h1{margin-top:23px}.intro{margin-bottom:16px}
+nav{position:sticky;top:0;display:flex;justify-content:space-evenly;background:#f8f7f2f5;padding:10px 0;margin-bottom:10px;border-bottom:1px solid #dbe2dc}
+nav a{text-decoration:none;font-size:14px;font-weight:600}article{scroll-margin-top:58px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><i>京</i>漫游北京</div><a href="http://127.0.0.1:8501" target="_blank" rel="noopener">打开本地应用 ↗</a></header>
+<h1>在北京，一天有三种走法</h1>
+<p class="intro">点开长图查看细节。下载任一原文件后，在应用的「路线规划」中选择「从文件继续」，就能调整安排。</p>
+<nav><a href="#sample1">宫城一日</a><a href="#sample2">亲子一日</a><a href="#sample3">预约游览</a></nav>
+<section>$cards</section>
+<footer>生成于 $date。按出行当日普通成人门票估算，交通、餐饮和未选项目另计。出发前请核实预约、开放、放映场次和交通时间。
+<details><summary>图片来源与许可</summary>照片来自 Wikimedia Commons，按版面裁切展示。<ul>$credits</ul></details></footer>
+</main>
+<dialog aria-label="行程长图"><form method="dialog"><button>关闭 ×</button></form><img alt=""></dialog>
+<script>
+const viewer=document.querySelector("dialog");
+document.querySelectorAll("article").forEach(card=>{
+ const photo=card.querySelector("img");
+ card.querySelector(".png").href=photo.src;
+ card.querySelector("button").onclick=()=>{
+   const zoom=viewer.querySelector("img");
+   zoom.src=photo.src;
+   zoom.alt=photo.alt;
+   viewer.showModal();
+   viewer.scrollTop=0;
+ };
+});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+</script>
+</body>
+</html>

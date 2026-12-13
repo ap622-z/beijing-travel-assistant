@@ -1,0 +1,25 @@
+.relation-board {position:relative;box-sizing:border-box;border:1px solid #e3ebe4;border-radius:14px;overflow:hidden;
+ font:14px/1.65 "Microsoft YaHei","PingFang SC",sans-serif;color:#20443e;background-color:#f6f9f6;
+ background-image:radial-gradient(#a0b7a852 .8px,transparent .8px);background-size:16px 16px}
+.relation-board svg {display:block;width:100%;cursor:grab;user-select:none;touch-action:pan-y}
+.relation-board svg:focus-visible {outline:2px solid #3b8875;outline-offset:-3px}
+.relation-board svg.moving {cursor:grabbing}
+.relation-board svg text {user-select:none;pointer-events:none}
+.n-title{font:bold 19px "SimSun","Songti SC",serif;fill:#193834}
+.n-kind{font:600 12px "Microsoft YaHei",sans-serif;fill:#52786e;letter-spacing:1px}
+.n-data{font:500 14.5px "Microsoft YaHei",sans-serif;fill:#203d39}
+.n-peer{font:600 14.5px "Microsoft YaHei",sans-serif;fill:#203d39}
+.n-dist{font:12px "Microsoft YaHei",sans-serif;fill:#57706d}
+.n-dist.primary{fill:#a73726}
+.relation-board svg .link {cursor:pointer;outline:none;touch-action:none}
+.relation-board svg .link .box {filter:drop-shadow(0 2px 3px #2549420b);transition:fill .18s}
+.relation-board svg .link:is(:hover,:focus) .box {stroke:#b24432;stroke-width:2;fill:#fff9f4}
+.relation-board svg .link:is(:hover,:focus) .n-peer {fill:#af3724}
+.toolbar {position:absolute;bottom:62px;left:50%;transform:translateX(-50%);display:flex;gap:2px;
+ border:1px solid #dce6de;background:white;border-radius:10px;padding:3px;box-shadow:0 2px 8px #142f2810}
+.toolbar button {height:30px;min-width:37px;font:20px/1 Arial,sans-serif;
+ display:grid;place-items:center;padding:0 6px;border:none;color:#265e56;background:transparent;border-radius:7px;cursor:pointer}
+.toolbar button:hover {background:#edf4ef}
+.peer-note {background:#ffffffef;min-height:49px;padding:9px 15px;box-sizing:border-box;border-top:1px solid #e1e9e2;
+ font-size:13px;display:flex;align-items:center;justify-content:center;text-align:center;color:#4b635b}
+@media(max-width:500px){.toolbar{bottom:67px}.peer-note{font-size:12px;min-height:52px;padding:6px 12px}}

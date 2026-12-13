@@ -1,0 +1,105 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#152f31;--quiet:#556b68;--green:#146358;--red:#aa3722;--line:#dae2db}
+html{font:16px/1.65 system-ui,-apple-system,"Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);background:#f8f7f2}
+body,h1,h2,p{margin:0}
+main{max-width:750px;margin:auto;padding:24px 22px 56px}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+header{position:relative;overflow:hidden;isolation:isolate;background:#233a3c;border-radius:20px;color:white;display:flex;flex-direction:column;align-items:flex-start;padding:29px 34px}
+header img,header:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+header:after{content:"";background:linear-gradient(115deg,#102b32d9 2%,#1d28362e 94%),linear-gradient(0deg,#0414168c,transparent);z-index:-1}
+.brand{display:flex;align-items:center;gap:9px;font-size:.88rem;letter-spacing:.045em;color:#fff}
+.brand i{display:grid;place-items:center;width:31px;height:32px;font:700 1.2rem/1 "Songti SC",SimSun,serif;background:var(--red);color:#fff;border-radius:7px;box-shadow:inset 0 0 0 2px var(--red),inset 0 0 0 3px #fff8;transform:rotate(-3deg)}
+h1,h2{font-family:"Songti SC",STSong,SimSun,serif;font-weight:700}
+h1{margin:31px 0 9px;font-size:clamp(1.35rem,5vw,2rem);letter-spacing:.01em}
+.stats,nav,.tags,.link-set{display:flex;align-items:center;flex-wrap:wrap}
+.stats{gap:3px 15px;line-height:1.35;font-size:.93rem}
+.stats span{padding-left:15px;border-left:1px solid #ffffff6e}
+nav{margin:15px 0;gap:6px 9px}
+nav a{padding:6px 12px;border:1px solid var(--line);border-radius:30px;background:white;font-size:.86rem}
+.reminders{font-size:.93rem;border-radius:14px;padding:14px 20px;border:1px solid #e7dfce;background:#fffcf5}
+.reminders b{display:inline-block;min-width:5.5em;font-weight:600;color:#7a5227}
+.reminders p+p{margin-top:7px}
+.reminders p:first-child b{color:var(--red)}
+small{display:block;font-size:.84rem;color:var(--quiet);margin-top:4px}
+.journey{position:relative;margin:26px 0 0 17px;padding:0 0 0 29px}
+.journey:before{content:"";position:absolute;left:0;top:12px;bottom:13px;width:1px;background:#b8cec4}
+.edge,.transfer,article,aside{position:relative}
+.edge{color:var(--quiet);font-size:.92rem;line-height:1.65}
+.edge b,time{font-weight:700;font-variant-numeric:tabular-nums;color:var(--green)}
+.edge:before,.no,aside:before{position:absolute;top:7px;left:-34px;width:11px;height:11px;background:var(--green);border-radius:50%;content:"";box-shadow:0 0 0 4px #f8f7f2}
+.edge.end{margin-top:18px}
+.transfer{font-size:.82rem;color:var(--quiet);margin:15px 0}
+.transfer a.leg-link{white-space:nowrap;display:inline-block;padding:3px 0;font-weight:600}
+article,aside{margin-top:14px;background:white;border-radius:16px;border:1px solid var(--line);padding:21px 23px;scroll-margin:20px}
+article:target{box-shadow:0 0 0 2px #86b7a9}
+.no{top:22px;left:-44px;background:var(--red);width:28px;height:28px;display:grid;place-items:center;color:white;font:600 .87rem Arial}
+article img{float:right;margin-left:12px;width:27%;max-width:146px;height:108px;object-fit:cover;border-radius:10px}
+h2{font-size:1.35rem;line-height:1.3;margin:4px 0 10px}
+.tags{gap:6px}
+.tags span{border-radius:5px;background:#edf4ee;color:var(--green);padding:2px 7px;font-size:.82rem}
+.tags .important{background:#faece5;color:var(--red)}
+.address,.hours,.note{font-size:.91rem}
+.address{clear:both;padding-top:13px}
+.sights{font-size:.91rem;clear:both;padding-top:13px}
+.sights b{color:var(--green)}
+.sights+.address{padding-top:4px}
+.hours{color:var(--green);margin-top:2px}
+.note{margin-top:7px;color:var(--quiet)}
+details{font-size:.84rem;border-top:1px solid #e6ece7;margin-top:12px;padding-top:9px}
+summary{cursor:pointer;color:var(--green);padding:2px 0}
+.link-set{gap:6px 17px;margin-top:9px;overflow-wrap:anywhere}
+.booking{font-size:.89rem;background:#edf5f1;border-radius:9px;padding:9px 13px;margin-top:10px;color:#1d554b}
+.booking a{white-space:nowrap}
+.gate-links{display:flex;align-items:center;gap:5px 13px;flex-wrap:wrap;margin-top:8px;font-size:.86rem}
+.gate-links span{font-size:.78rem;color:var(--quiet)}
+.gate-links a{font-weight:600;text-underline-offset:4px;padding:4px 0}
+@media print{.gate-links,.leg-link{display:none!important}}
+aside{padding:13px 19px;background:#fbf2df;border-color:#ebdfc7;color:#7a5227;font-size:.9rem}
+aside:before{top:20px;left:-35px;background:#b4833f}
+aside small{color:#7a6245}
+footer{color:var(--quiet);font-size:.85rem;margin:24px 0 0;padding-top:15px;border-top:1px solid var(--line)}
+ul{padding-left:18px}
+.back{display:block;margin-top:18px;font-weight:600;text-align:center}
+@media(max-width:570px){
+ main{padding:12px 13px 38px}
+ header{border-radius:16px;padding:20px 17px}
+ h1{margin:24px 0 7px}
+ .stats{gap:6px 9px;font-size:.81rem}
+ .stats span{padding-left:9px}
+ nav{gap:6px;margin:12px 0}
+ nav a{font-size:.81rem;padding:6px 10px}
+ .reminders{padding:12px 13px;font-size:.88rem}
+ .journey{margin:20px 0 0 10px;padding-left:20px}
+ .edge,.transfer{font-size:.81rem}
+ .edge:before{left:-25px;top:6px}
+ article,aside{padding:14px 13px;border-radius:13px}
+ .no{left:-32px;top:16px;width:23px;height:23px}
+ aside:before{left:-26px}
+ article img{width:28%;height:83px;margin-left:7px}
+ h2{font-size:1.17rem}
+ .tags{gap:4px}
+ .tags span{font-size:.76rem;padding:2px 5px}
+ .address,.hours,.note{font-size:.85rem}
+ time{font-size:.93rem}
+ .transfer{margin:11px 0}
+}
+@media print{
+ @page{size:A4;margin:11mm}
+ html{font-size:11pt;background:white}
+ main{max-width:none;padding:0}
+ header{color:var(--ink);padding:0;display:block;background:none}
+ header:after,header img,nav,.back,.brand i,details{display:none}
+ .brand{color:var(--green)}
+ h1{font-size:1.5rem;margin:1px 0 6px}
+ .reminders{margin-top:8px;padding:6px 12px}
+ .reminders p+p,.address,.note{margin:0;padding-top:3px}
+ .journey{margin-top:12px}
+ .transfer,.edge{break-after:avoid;margin:5px 0}
+ article,aside{break-inside:avoid;margin-top:4px;padding:9px 15px}
+ time,h2{display:inline-block;margin:0 12px 3px 0}
+ article img{height:72px;width:105px}
+ .no{color:var(--red);background:white;border:1px solid var(--red);box-shadow:none}
+ footer{margin-top:10px}
+}

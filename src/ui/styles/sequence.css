@@ -1,0 +1,37 @@
+/* Sequence and dwell-time editing */
+.st-key-must_options {gap:.55rem 1.25rem;flex-wrap:wrap}
+.st-key-timeline_start {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.5rem}
+.stApp .st-key-retime_trip button {color:var(--jade);padding:.2rem 0}
+.stApp .st-key-retime_trip button p {white-space:nowrap;font-size:.88rem;font-weight:550}
+.st-key-seq_list {gap:0}
+.st-key-seq_list [class*="st-key-seq_row_"] {display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 136px 40px 40px;gap:8px;
+ padding:15px 0;border-bottom:1px solid var(--line)}
+.st-key-seq_list [class*="st-key-seq_row_"]:not(:has(button)) {grid-template-columns:minmax(0,1fr) 136px}
+.seq-place {display:flex;gap:15px;align-items:center;color:var(--ink);font-size:.97rem}
+.seq-place img {flex-shrink:0;width:82px;height:60px;object-fit:cover!important;border-radius:9px}
+.seq-place b {font-weight:600}
+.seq-place small {display:block;margin-top:3px;font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.st-key-seq_list button {display:flex;justify-content:center;align-items:center;width:40px;padding:0;color:var(--jade)}
+.st-key-seq_list button [data-testid="stMarkdownContainer"] {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.st-key-seq_list button:disabled {opacity:.36}
+.st-key-seq_list [data-baseweb="select"] {min-width:0;font-size:.86rem}
+.st-key-seq_list [data-baseweb="select"]>div:first-child {border-radius:9px;background:var(--subtle)}
+.seq-values {display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--jade-bg);border-radius:13px;padding:15px 19px;color:var(--muted);font-size:.83rem}
+.seq-values b {color:var(--jade);display:block;font-size:1.14rem;margin:4px 0}
+.seq-values span {font-size:.78rem}
+@media(max-width:740px) {
+ .stApp .st-key-retime_trip button p {font-size:.8rem}
+ .st-key-timeline_start .journey-origin {display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:6px;font-size:.79rem}
+ .st-key-timeline_start .journey-origin strong {font-size:.89rem}
+ .st-key-timeline_start .journey-origin b {margin-left:10px}
+ .st-key-seq_list [class*="st-key-seq_row_"] {grid-template-columns:minmax(0,1fr) auto auto;gap:9px;padding:12px 0}
+ .st-key-seq_list [class*="st-key-seq_row_"]>:first-child {grid-column:1/-1}
+ .st-key-seq_list [class*="st-key-seq_row_"]:not(:has(button)) {grid-template-columns:minmax(0,1fr)}
+ .seq-place img {width:58px;height:48px}
+ .seq-place b {font-size:.95rem}
+ .seq-place small {font-size:.81rem}
+ .seq-values {padding:11px 10px;font-size:.77rem}
+ .seq-values b {font-size:.93rem}
+ .seq-values span {font-size:.71rem}
+ .st-key-change_notice {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem}
+}

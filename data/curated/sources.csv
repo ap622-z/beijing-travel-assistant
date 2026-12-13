@@ -1,0 +1,26 @@
+﻿source_id,source_name,source_type,url,license,retrieved_at,status,used_for,notes
+osm_overpass,OpenStreetMap Overpass API,geodata,https://www.openstreetmap.org/,ODbL 1.0,2026-12-07,used,景点名称、坐标、部分开放时间,通过 Overpass API 获取北京范围内目标景点 POI，已保存原始快照。
+open_meteo,Open-Meteo,weather_api,https://open-meteo.com/,CC BY 4.0,2026-12-07,planned,实时天气预报与更新时间,阶段 4 接入；无需 API Key。
+deepseek,DeepSeek API,llm_api,https://api-docs.deepseek.com/,服务条款,2026-12-07,planned,RAG 问答与行程调整意图解析,通过本地 .env 读取 DEEPSEEK_API_KEY，不写入代码。
+wikipedia_zh,中文维基百科 / Wikidata,encyclopedia,https://zh.wikipedia.org/,CC BY-SA 4.0,2026-12-07,planned,景点简介、历史与文化知识文档,阶段 2 接入；使用时保留署名。当前网络环境暂未抓取。
+amap_tiles,高德地图瓦片,map_tiles,https://www.amap.com/,服务条款,2026-12-07,planned,路线地图底图,阶段 3 接入；注意 WGS-84 到 GCJ-02 坐标转换。
+site_06,故宫博物院官网,official_site,https://www.dpm.org.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_07,北京旅游网,official_tourism,https://www.visitbeijing.com.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_08,中国国家博物馆官网,official_site,https://www.chnmuseum.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_09,恭王府博物馆官网,official_site,https://www.pgm.org.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_10,雍和宫官网,official_site,https://www.yonghegong.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_11,孔庙和国子监博物馆官网,official_site,http://www.kmgzj.com/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_12,北京天文馆/北京古观象台官网,official_site,http://www.bjp.org.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_13,中国美术馆官网,official_site,https://www.namoc.org/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_14,首都博物馆官网,official_site,https://www.capitalmuseum.org.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_15,北京动物园官网,official_site,https://www.beijingzoo.com/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_16,北京鲁迅博物馆官网,official_site,http://www.luxunmuseum.com.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_17,北京大观园官网,official_site,http://www.bjdgy.com/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_18,圆明园遗址公园官网,official_site,https://www.yuanmingyuanpark.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_19,北京奥林匹克公园官网,official_site,https://www.bopac.gov.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_20,国家体育场（鸟巢）官网,official_site,https://www.n-s.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_21,国家游泳中心（水立方）官网,official_site,https://www.water-cube.com/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_22,798艺术区官网,official_site,http://www.798art.org/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_23,八达岭长城官网,official_site,https://www.badaling.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_24,慕田峪长城官网,official_site,https://www.mutianyu.com.cn/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。
+site_25,明十三陵官网,official_site,https://www.mingtombs.com/,站点条款,2026-12-07,used,开放时间、门票与预约规则的人工核验参考,阶段 0 登记；具体字段仍需出发前复核。

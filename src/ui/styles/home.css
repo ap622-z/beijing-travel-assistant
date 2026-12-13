@@ -1,0 +1,89 @@
+.stApp .st-key-cover {
+  position:relative;isolation:isolate;overflow:hidden;border-radius:22px;
+  padding:clamp(2.6rem,4.5vw,4.15rem) 5.2%;color:white;
+  background:linear-gradient(95deg,rgba(7,32,33,.88) 0%,rgba(8,33,34,.57) 35%,#0a1e2421 66%,#0d1b1e05 93%),
+    linear-gradient(0deg,#02151450,transparent 50%),url("app/static/tower.jpg") 13% 44%/120% auto no-repeat,#183936;
+}
+.stApp .st-key-cover [data-testid="stHtml"] {color:white}
+.hero-copy .hero-kicker {display:flex;gap:12px;align-items:center;font-size:.87rem;letter-spacing:.24em;font-weight:500;color:#faefd8}
+.hero-kicker span {display:inline-block;width:30px;height:1.5px;background:#ecce9c}
+.stApp .hero-copy h1 {font-size:clamp(2.4rem,4.3vw,3.95rem);font-weight:bold;margin:13px 0 8px!important;letter-spacing:.025em;line-height:1.3}
+.stApp .hero-copy p {font-size:1rem;line-height:1.8;max-width:29em;color:#fffffff2!important;text-shadow:0 1px 4px #10241988}
+.hero-location {position:absolute;right:1.45rem;bottom:1.3rem;font-size:.78rem;letter-spacing:.065em;color:#fffcf5ed;text-shadow:0 2px 6px #0008}
+.st-key-cover [data-testid="stElementContainer"]:has(.hero-copy) {position:static}
+.st-key-hero_actions {margin-top:.8rem;gap:.85rem}
+.st-key-cover .stButton button {padding:.76rem 1.28rem;border-radius:10px;min-height:46px}
+.st-key-cover .stButton button p {font-size:.96rem;font-weight:600;letter-spacing:.035em}
+.st-key-cover .stButton button[kind="primary"] {background:#b33b28;border-color:#b33b28}
+.st-key-cover .stButton button[kind="primary"]:hover {background:#9e2c1d;border-color:#9e2c1d}
+.st-key-cover .stButton button[kind="secondary"] {background:#1c343249;backdrop-filter:blur(7px);border-color:#ffffffa2;color:#fff}
+.st-key-cover .stButton button[kind="secondary"]:hover {background:#fff;color:var(--ink);border-color:#fff}
+.st-key-resume {background:#edf3ee;border:1px solid #d7e4db;border-radius:13px;padding:11px 19px;gap:.4rem .9rem;justify-content:space-between}
+.resume-text {display:flex;gap:.4rem 1rem;align-items:center;flex-wrap:wrap;font-size:.94rem}
+.resume-text b {color:var(--jade)}
+.resume-text span {color:var(--muted);font-size:.86rem}
+.st-key-picks [class*="st-key-pick_"] {
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:17px;gap:0;overflow:hidden;
+  box-shadow:0 2px 8px #25483e04;transition:box-shadow .25s,border-color .25s,transform .25s;
+}
+.st-key-picks [class*="st-key-pick_"]:hover {
+  box-shadow:var(--shadow);border-color:#c5d3c9;transform:translateY(-3px)
+}
+.trip-image {position:relative;height:clamp(145px,13vw,192px);overflow:hidden;background:var(--faint)}
+.trip-image img {display:block;width:100%;height:100%;object-fit:cover!important;position:absolute;inset:0;transition:transform .4s}
+.st-key-pick_tiantan img {object-position:50% 21%}
+.st-key-pick_badaling img {object-position:50% 12%}
+.st-key-picks [class*="st-key-pick_"]:hover img {transform:scale(1.045)}
+.trip-image span {position:absolute;top:14px;left:15px;border-radius:7px;padding:4px 10px;background:#102d2ba6;backdrop-filter:blur(6px);font-size:.81rem;color:white;font-weight:550}
+.trip-text {padding:clamp(15px,1.45vw,22px)}
+.trip-meta {display:flex;align-items:center;gap:clamp(5px,.68vw,10px);color:var(--jade);font-size:.8rem;font-weight:500;flex-wrap:wrap}
+.trip-meta i {background:#88aa9f;width:3px;height:3px;border-radius:50%}
+.stApp .trip-text h3 {font-size:1.42rem;margin:6px 0!important;letter-spacing:.04em}
+.trip-path {color:var(--muted);font-size:.9rem;line-height:1.55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trip-price {margin-top:18px;font-size:.82rem;color:var(--muted);line-height:28px}
+.trip-price strong {color:var(--seal);font-size:1.17rem;margin-left:3px}
+.st-key-picks [data-testid="stElementContainer"]:has(button) {position:absolute;inset:0;width:100%;height:100%}
+.st-key-picks .stButton {width:100%;height:100%}
+.stApp .st-key-picks button[kind="secondary"] {
+  position:absolute;inset:0;width:100%;height:100%;justify-content:flex-end;align-items:flex-end;
+  border:none;background:transparent;color:var(--jade);padding:clamp(15px,1.45vw,22px);line-height:28px;
+}
+.stApp .st-key-picks button[kind="secondary"] > div {width:auto;margin-left:auto}
+.stApp .st-key-picks button[kind="secondary"] p {font-size:.9rem;font-weight:600;line-height:28px}
+.stApp .st-key-picks button[kind="secondary"] [data-testid="stIconMaterial"] {line-height:28px;transition:transform .25s}
+.stApp .st-key-picks button[kind="secondary"]:hover {color:var(--seal)}
+.stApp .st-key-picks button[kind="secondary"]:hover [data-testid="stIconMaterial"] {transform:translateX(4px)}
+.st-key-picks [class*="st-key-pick_"]:has(:focus-visible) {outline:3px solid var(--jade);outline-offset:2px}
+.st-key-credits [data-testid="stExpander"] details {background:transparent;border:none;border-top:1px solid var(--line);border-radius:0}
+.st-key-credits [data-testid="stExpander"] summary p {font-weight:400;font-size:.85rem;color:var(--muted)}
+.credits {font-size:.83rem;column-count:2;line-height:1.7;overflow-wrap:anywhere}
+.credits li {break-inside:avoid;margin-bottom:5px}
+@media(max-width:860px) {
+  .stApp .st-key-cover {background-size:cover,cover,cover;background-position:45% 52%}
+  .trip-text {padding:14px}
+  .trip-price span {display:none}
+  .stApp .st-key-picks button[kind="secondary"] {padding:14px}
+  .trip-path {font-size:.83rem;white-space:normal}
+  .hero-location {display:none}
+}
+@media(max-width:740px) {
+  .stApp .st-key-cover {padding:2.2rem 6%;border-radius:17px;background-position:45% center}
+  .stApp .hero-copy h1 {font-size:clamp(1.62rem,7.7vw,2.5rem);margin:13px 0 8px!important}
+  .stApp .hero-copy p {font-size:.9rem;max-width:21em}
+  .hero-copy .hero-kicker {font-size:.78rem}
+  .st-key-hero_actions {margin-top:4px;gap:.56rem}
+  .st-key-cover .stButton button {padding:.55rem .84rem;min-height:44px}
+  .st-key-cover .stButton button p {font-size:.9rem}
+  .trip-price span {display:inline}
+  .trip-price {margin-top:11px}
+  .trip-image {height:clamp(150px,44vw,230px)}
+  .stApp .trip-text h3 {font-size:1.3rem}
+  .st-key-resume {padding:12px 15px}
+  .resume-text {gap:.32rem .68rem}
+  .credits {column-count:1}
+}
+@media(max-width:390px) {
+ .st-key-cover .stButton button {padding:.5rem .65rem}
+ .st-key-cover .stButton button [data-testid="stIconMaterial"] {display:none}
+ .st-key-cover .stButton button p {font-size:.84rem}
+}

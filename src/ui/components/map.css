@@ -1,0 +1,58 @@
+#map-shell{position:relative;width:100%;overflow:hidden;border-radius:15px;border:1px solid #d8dfda;box-sizing:border-box}
+.geo{width:100%;height:100%;isolation:isolate;font:14px "Microsoft YaHei","PingFang SC",sans-serif;--forest:#15594e;
+ background-color:#eef2ec;background-image:linear-gradient(#51756f17 1px,transparent 1px),linear-gradient(90deg,#51756f17 1px,transparent 1px);background-size:34px 34px}
+.geo .leaflet-tile-pane{filter:saturate(.5) contrast(.9) brightness(1.06)}
+.geo .leaflet-popup-content-wrapper{padding:0;overflow:hidden;box-shadow:0 5px 22px #0d2a2e29;border-radius:13px}
+.geo .leaflet-popup-content{margin:0!important;line-height:1.6}
+.geo .leaflet-popup-close-button{background:#fffdf8;color:#1b3936;border-radius:50%;top:6px;right:6px;line-height:22px}
+.spot{font-size:12px;line-height:1.6;padding:13px;overflow-wrap:anywhere;background:#fff;
+ max-height:var(--popup-height);box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain}
+.spot-photo{display:block;width:calc(100% + 26px)!important;height:75px;object-fit:cover;margin:-13px -13px 10px}
+.spot-title{display:block;color:#163a35;font-size:16px;line-height:1.35;margin-bottom:6px}
+.spot-meta{color:#50635f}
+.spot-access{color:#15594e;font-weight:600}
+.geo .spot-marker{display:inline-block;color:#15594e;text-underline-offset:3px;font-weight:600;padding:6px 0 1px}
+.spot-time,.spot-food{font-size:13px;color:#a73726;font-weight:600;margin:3px 0;white-space:pre-line}
+.spot-food{color:#805927;font-size:12px}
+.spot-action{display:block;color:var(--forest);background:#edf5f1;padding:7px 9px;margin:9px 0 0;
+ font:600 13px "Microsoft YaHei",sans-serif;border:none;border-radius:7px;cursor:pointer;width:100%}
+.spot-action:hover{background:var(--forest);color:#fff}
+.spot-buttons{display:flex;gap:6px}
+.spot-buttons .spot-action{white-space:nowrap;flex:1 1 auto;min-height:34px}
+.spot-buttons .spot-wish{background:#f8ede6;color:#9e3524;flex-basis:77px;flex-shrink:0}
+.spot-wish[aria-pressed=true],.spot-wish:hover:not(:disabled){background:#a83523;color:#fff}
+.spot-wish:disabled{opacity:.68;cursor:default}
+.pin-holder{cursor:pointer;overflow:visible;border:none!important;background:transparent!important}
+.pin{height:100%;width:100%;position:relative;box-sizing:border-box;box-shadow:0 2px 6px #12383548;background:#19635a;
+ color:#fff;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;font:bold 14px/1 Arial,"Microsoft YaHei",sans-serif}
+.pin.tour{background:#ad3625;border-width:2.5px}
+.pin.picked{background:#ab3826;outline:4px solid #bd41294d}
+.pin.picked .pin-label{background:#9c3321;color:white}
+.pin.origin{background:#164d49;font-size:13px}
+.pin.lunch{outline:3px solid #d39f54;outline-offset:2px}
+.pin-label{position:absolute;font:600 12px/1.42 "Microsoft YaHei",sans-serif;white-space:nowrap;
+ padding:3px 7px;box-sizing:border-box;background:#fffffff5;box-shadow:0 1px 4px #12272124;border-radius:5px;pointer-events:none;color:#193633}
+.pin-holder:hover .pin,.pin-holder:focus .pin{background:#a83b2b;outline:2px solid #ac402a;outline-offset:2px}
+.pin-holder:hover .pin-label,.pin-holder:focus .pin-label{color:#a73726;display:block!important}
+.geo .leaflet-control-zoom,.fit-map{border:none;border-radius:9px;overflow:hidden;box-shadow:0 2px 9px #0d36222b}
+.geo .leaflet-control-zoom a,.fit-map{color:#1e5048;background:#fffffffa}
+.geo .leaflet-control-zoom a{height:33px;width:33px;border-color:#dfe5df}
+.fit-map{width:35px;height:35px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.geo .leaflet-control-zoom a:hover,.fit-map:hover {background:#f2f5ef}
+.geo .leaflet-control-attribution{font-size:10px;background:#ffffffce}
+.geo .leaflet-control-attribution a{color:#12564a}
+.geo .leaflet-control-scale-line{font-size:10px;color:#364d48;border-color:#617c74;border-width:1.5px}
+.switch-map{height:34px;padding:0 11px;border:1px solid #d4ddd5;box-shadow:0 1px 5px #19322a17;border-radius:7px;
+ background:#fffffff2;color:#20584e;cursor:pointer;font:600 12px "Microsoft YaHei",sans-serif}
+.switch-map:hover,.switch-map[aria-pressed="true"]{background:#eaf4ee}
+.no-tiles{position:absolute;z-index:402;top:55px;left:12px;pointer-events:none;
+ font:12px/1.5 "Microsoft YaHei",sans-serif;background:#fffcf3ee;color:#85612b;border-radius:6px;padding:4px 8px}
+
+
+.cluster-pin {border:none!important;background:transparent!important;outline:none}
+.cluster {display:grid;place-items:center;height:100%;width:100%;border-radius:50%;box-sizing:border-box;
+  border:2px solid white;background:#175e57;color:#fff;font:700 14px/1 Arial,sans-serif;cursor:pointer;
+  box-shadow:0 1px 5px #14332b50,0 0 0 5px #36847835;transition:transform .15s}
+.cluster-pin:hover .cluster,.cluster-pin:focus .cluster {outline:2px solid #a23728;background:#a23728;transform:scale(1.08)}
+.cluster-pin.picked .cluster:before{content:"";width:9px;height:9px;border-radius:50%;position:absolute;
+  background:#af3926;border:2px solid white;top:-1px;right:-1px}

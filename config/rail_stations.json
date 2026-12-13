@@ -1,0 +1,55 @@
+{
+  "reviewed_on": "2026-12-13",
+  "source": "https://www.beijing.gov.cn/ywdt/gzdt/202512/t20251227_4368256.html",
+  "coordinates": "WGS84 · © OpenStreetMap contributors (ODbL) · https://www.openstreetmap.org/copyright",
+  "stations": {
+    "rail_central": {
+      "name": "北京站",
+      "lat": 39.9011168,
+      "lng": 116.4210134,
+      "url": "https://www.openstreetmap.org/node/269996666"
+    },
+    "rail_south": {
+      "name": "北京南站",
+      "lat": 39.8634831,
+      "lng": 116.3723994,
+      "url": "https://www.openstreetmap.org/node/539260172"
+    },
+    "rail_west": {
+      "name": "北京西站",
+      "lat": 39.8936695,
+      "lng": 116.3151027,
+      "url": "https://www.openstreetmap.org/node/7780210950"
+    },
+    "rail_north": {
+      "name": "北京北站",
+      "lat": 39.9459061,
+      "lng": 116.3461866,
+      "url": "https://www.openstreetmap.org/node/8016534536"
+    },
+    "rail_chaoyang": {
+      "name": "北京朝阳站",
+      "lat": 39.9433162,
+      "lng": 116.5024181,
+      "url": "https://www.openstreetmap.org/node/1824913462"
+    },
+    "rail_fengtai": {
+      "name": "北京丰台站",
+      "lat": 39.8499954,
+      "lng": 116.2953417,
+      "url": "https://www.openstreetmap.org/node/124205138"
+    },
+    "rail_qinghe": {
+      "name": "清河站",
+      "lat": 40.0400025,
+      "lng": 116.3090931,
+      "url": "https://www.openstreetmap.org/node/7116372190"
+    },
+    "rail_tongzhou": {
+      "name": "北京通州站",
+      "lat": 39.9079706,
+      "lng": 116.7001463,
+      "url": "https://www.openstreetmap.org/node/6124474481"
+    }
+  }
+}

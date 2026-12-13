@@ -1,0 +1,378 @@
+{
+  "reviewed_on": "2026-12-13",
+  "coordinates": "WGS84 · © OpenStreetMap contributors (ODbL) · https://www.openstreetmap.org/copyright",
+  "stops": {
+    "天安门东站": {"kind": "metro", "lat": 39.9063337, "lng": 116.3949169, "osm": "node/5441520625"},
+    "神武门站": {"kind": "bus", "lat": 39.9217714, "lng": 116.3895436, "osm": "node/7546474231"},
+    "北海北站": {"kind": "metro", "lat": 39.9317985, "lng": 116.3800445, "osm": "node/5441526453"},
+    "北海站": {"kind": "bus", "lat": 39.9210071, "lng": 116.3829081, "osm": "node/4275133990"},
+    "什刹海站": {"kind": "metro", "lat": 39.9359528, "lng": 116.3900647, "osm": "node/5305505993"},
+    "南锣鼓巷站": {"kind": "metro", "lat": 39.9316439, "lng": 116.3966927, "osm": "node/6497767616"},
+    "天坛东门站": {"kind": "metro", "lat": 39.8822567, "lng": 116.4145694, "osm": "node/7896842490"},
+    "天坛南门站": {"kind": "bus", "lat": 39.8705715, "lng": 116.4026823, "osm": "node/9724951840"},
+    "雍和宫站": {"kind": "metro", "lat": 39.9469713, "lng": 116.4101645, "osm": "node/5305505987"},
+    "安定门站": {"kind": "metro", "lat": 39.9476674, "lng": 116.4020676, "osm": "node/6724644889"},
+    "建国门站": {"kind": "metro", "lat": 39.9071594, "lng": 116.4292321, "osm": "node/5430497283"},
+    "中国美术馆站": {"kind": "metro", "lat": 39.9236287, "lng": 116.4045447, "osm": "node/6172173744"},
+    "王府井站": {"kind": "metro", "lat": 39.9069496, "lng": 116.4052789, "osm": "node/6617849503"},
+    "前门站": {"kind": "metro", "lat": 39.8982814, "lng": 116.3929416, "osm": "node/6724644886"},
+    "天安门西站": {"kind": "metro", "lat": 39.9059702, "lng": 116.3851622, "osm": "node/6447754030"},
+    "木樨地站": {"kind": "metro", "lat": 39.9061161, "lng": 116.3315051, "osm": "node/6617849501"},
+    "动物园站": {"kind": "metro", "lat": 39.9369392, "lng": 116.332733, "osm": "node/5429399341"},
+    "阜成门站": {"kind": "metro", "lat": 39.922313, "lng": 116.3500666, "osm": "node/6724644887"},
+    "菜市口站": {"kind": "metro", "lat": 39.887991, "lng": 116.3682164, "osm": "node/3369459847"},
+    "菜户营站": {"kind": "metro", "lat": 39.8662594, "lng": 116.3366819, "osm": "node/3367069257"},
+    "北宫门站": {"kind": "metro", "lat": 40.0011928, "lng": 116.2713671, "osm": "node/6497814374"},
+    "西苑站": {"kind": "metro", "lat": 39.9966984, "lng": 116.2855319, "osm": "node/6580603898"},
+    "颐和园西门站": {"kind": "metro", "lat": 39.984516, "lng": 116.2571775, "osm": "node/5621379388"},
+    "圆明园站": {"kind": "metro", "lat": 39.9982949, "lng": 116.3036739, "osm": "node/7861046849"},
+    "圆明园东门站": {"kind": "bus", "lat": 40.0141069, "lng": 116.3119689, "osm": "node/11074650750"},
+    "香山站": {"kind": "metro", "lat": 39.9927971, "lng": 116.1984344, "osm": "node/5621379390"},
+    "国家植物园站": {"kind": "metro", "lat": 39.992263, "lng": 116.2097518, "osm": "node/5621379391"},
+    "奥林匹克公园站": {"kind": "metro", "lat": 40.0003857, "lng": 116.3867559, "osm": "node/3379245688"},
+    "奥体中心站": {"kind": "metro", "lat": 39.9841327, "lng": 116.387583, "osm": "node/8073325264"},
+    "望京南站": {"kind": "metro", "lat": 39.983663, "lng": 116.4750023, "osm": "node/3362693216"},
+    "工人体育场站": {"kind": "metro", "lat": 39.9323548, "lng": 116.4442038, "osm": "node/11481744716"},
+    "朝阳公园站": {"kind": "metro", "lat": 39.9323096, "lng": 116.4725284, "osm": "node/3363577821"},
+    "枣营站": {"kind": "metro", "lat": 39.942932, "lng": 116.4690136, "osm": "node/3363538820"},
+    "八达岭长城站": {"kind": "rail", "lat": 40.3603284, "lng": 116.0050515, "osm": "node/6472124842"},
+    "慕田峪环岛站": {"kind": "bus", "lat": 40.4137927, "lng": 116.5404555, "osm": "node/1704448373"},
+    "定陵站": {"kind": "bus", "lat": 40.2921097, "lng": 116.2247819, "osm": "node/2381710981"},
+    "居庸关长城站": {"kind": "bus", "lat": 40.2866989, "lng": 116.0703587, "osm": "node/11098739159"}
+  },
+  "places": {
+    "798": {
+      "station": "望京南站", "lines": ["地铁14号线"], "note": "出站后仍需步行一段，也可查公交大山子路口南站。",
+      "sources": [
+        "https://english.visitbeijing.com.cn/article/47OO2C3aTxI",
+        "https://s.visitbeijing.com.cn/attraction/120339"
+      ]
+    },
+    "gugong": {
+      "station": "天安门东站", "lines": ["地铁1号线"], "gate": "午门", "note": "步行前往午门，沿途按现场指引通行。",
+      "sources": [
+        "https://www.dpm.org.cn/Visit.html"
+      ]
+    },
+    "tiananmen": {
+      "station": "天安门东站", "lines": ["地铁1号线"], "note": "也可从天安门西站下车，按预约指引前往广场。",
+      "sources": [
+        "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566110.html"
+      ]
+    },
+    "guobo": {
+      "station": "天安门东站", "lines": ["地铁1号线"], "note": "出站后按指引步行到国博观众入口。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line1/202206/t20220624_2750304.html"
+      ]
+    },
+    "jingshan": {
+      "station": "神武门站", "lines": ["公交"], "gate": "南门", "note": "在故宫北侧下车后，按指引前往景山南门。",
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/gzdt/202610/t20261007_4891638.html",
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_732675.html"
+      ]
+    },
+    "beihai": {
+      "station": "北海北站", "lines": ["地铁6号线"], "gate": "北门", "note": "从公园北侧入园，适合衔接什刹海。",
+      "alternatives": [
+        {
+          "station": "北海站",
+          "lines": [
+            "公交"
+          ],
+          "gate": "文津街一侧",
+          "note": "步行至文津街一侧，按开放门区入园。",
+          "sources": [
+            "https://s.visitbeijing.com.cn/attraction/117807",
+            "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_732583.html"
+          ]
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line6/202206/t20220623_2750071.html"
+      ]
+    },
+    "shichahai": {
+      "station": "什刹海站", "lines": ["地铁8号线"], "note": "步行前往前海一带。",
+      "sources": [
+        "https://whlyj.beijing.gov.cn/ztzl/wmly/202311/t20231110_3298952.html"
+      ]
+    },
+    "gongwangfu": {
+      "station": "北海北站", "lines": ["地铁6号线"], "gate": "正门", "note": "从 B 口出站，可经三座桥胡同前往一号门。",
+      "sources": [
+        "https://www.pgm.org.cn/pgm/daolan/daolan.shtml"
+      ]
+    },
+    "nanluoguxiang": {
+      "station": "南锣鼓巷站", "lines": ["地铁6号线", "地铁8号线"], "note": "从巷子南侧开始步行。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line6/202206/t20220624_2750389.html",
+        "https://www.bjsubway.com/station/fwss/line8/2025-10-28/641.html"
+      ]
+    },
+    "tiantan": {
+      "station": "天坛东门站", "lines": ["地铁5号线"], "gate": "东门", "note": "从公园东侧入园。",
+      "alternatives": [
+        {
+          "station": "天坛南门站",
+          "lines": [
+            "公交"
+          ],
+          "gate": "南门",
+          "note": "下车后从天坛南门入园。",
+          "sources": [
+            "https://s.visitbeijing.com.cn/attraction/101409",
+            "https://zdzqgw.beijing.gov.cn/zqfw/cxzn/202310/t20231012_3275952.html"
+          ]
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line5/202206/t20220623_2750055.html"
+      ]
+    },
+    "yonghegong": {
+      "station": "雍和宫站", "lines": ["地铁2号线", "地铁5号线"], "note": "步行前往雍和宫。",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/47QrT0ODl0n"
+      ]
+    },
+    "kongmiao": {
+      "station": "安定门站", "lines": ["地铁2号线"], "note": "步行前往国子监街。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line2/202206/t20220624_2750321.html"
+      ]
+    },
+    "guguanxiangtai": {
+      "station": "建国门站", "lines": ["地铁1号线", "地铁2号线"], "note": "从 C 口出站。",
+      "sources": [
+        "https://www.bjp.org.cn/xwzx/tzgg/4028c136928c9e0601928f918b5a0024.shtml",
+        "https://www.bjsubway.com/station/xltcx/line1/2013-08-19/19.html",
+        "https://www.bjsubway.com/station/xltcx/line2/2013-08-26/260.html"
+      ]
+    },
+    "meishuguan": {
+      "station": "中国美术馆站", "lines": ["地铁8号线"], "note": "也可从东四站步行前往。",
+      "sources": [
+        "https://www.namoc.cn/namoc/cgzn/dl.shtml"
+      ]
+    },
+    "wangfujing": {
+      "station": "王府井站", "lines": ["地铁1号线", "地铁8号线"], "note": "从步行街南侧开始逛。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line1/202206/t20220624_2750302.html",
+        "https://www.bjsubway.com/station/fwss/line8/2025-10-28/641.html"
+      ]
+    },
+    "qianmen": {
+      "station": "前门站", "lines": ["地铁2号线", "地铁8号线"], "note": "从正阳门一侧往南逛。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line2/202206/t20220624_2750319.html",
+        "https://www.bjsubway.com/station/fwss/line8/2025-10-28/641.html"
+      ]
+    },
+    "dashilan": {
+      "station": "前门站", "lines": ["地铁2号线", "地铁8号线"], "note": "沿前门大街步行至大栅栏。",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4SpZqv7gnTK"
+      ]
+    },
+    "beijingfang": {
+      "station": "前门站", "lines": ["地铁2号线", "地铁8号线"], "note": "步行到廊坊头条一带。",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4GqtDh2m6zY"
+      ]
+    },
+    "zhongshan": {
+      "station": "天安门西站", "lines": ["地铁1号线"], "note": "步行前往中山公园。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line1/202206/t20220624_2750308.html"
+      ]
+    },
+    "laodong": {
+      "station": "天安门东站", "lines": ["地铁1号线"], "note": "步行前往劳动人民文化宫。",
+      "sources": [
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_734362.html"
+      ]
+    },
+    "shoubo": {
+      "station": "木樨地站", "lines": ["地铁1号线"], "note": "出站向东步行约 500 米。",
+      "sources": [
+        "https://www.capitalmuseum.org.cn/visit"
+      ]
+    },
+    "dongwuyuan": {
+      "station": "动物园站", "lines": ["地铁4号线"], "note": "从动物园南门入园。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line4/202206/t20220624_2750333.html"
+      ]
+    },
+    "tianwenguan": {
+      "station": "动物园站", "lines": ["地铁4号线"], "note": "从 D 口出站，天文馆和动物园分处道路两侧，请按指引过街。",
+      "sources": [
+        "https://www.bjp.org.cn/cgzn/ylzn/index.shtml",
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line4/202206/t20220624_2750332.html"
+      ]
+    },
+    "luxun": {
+      "station": "阜成门站", "lines": ["地铁2号线"], "note": "步行至阜成门内的鲁迅故居和博物馆。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line2/202206/t20220624_2750316.html"
+      ]
+    },
+    "fayuansi": {
+      "station": "菜市口站", "lines": ["地铁4号线", "地铁7号线"], "note": "由 D 口出站，步行至法源寺。",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4QEknTiFNlU?device=amp"
+      ]
+    },
+    "baiyunguan": {
+      "station": "木樨地站", "lines": ["地铁1号线"], "note": "出站后步行约 1 公里，也可查公交白云观站。",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4N0ZObR2WC1"
+      ]
+    },
+    "daguanyuan": {
+      "station": "菜户营站", "lines": ["地铁14号线"], "note": "出站后步行约 1.5 公里。想少走路可查公交大观园西门站。",
+      "sources": [
+        "https://www.visitbeijing.com.cn/article/4ObW8ccN1nb?device=amp",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260319_4561892.html"
+      ]
+    },
+    "yiheyuan": {
+      "station": "北宫门站", "lines": ["地铁4号线"], "gate": "北宫门", "note": "适合从北宫门入园。",
+      "alternatives": [
+        {
+          "station": "西苑站",
+          "lines": [
+            "地铁4号线"
+          ],
+          "gate": "东宫门",
+          "note": "步行至颐和园东宫门。",
+          "sources": [
+            "https://www.visitbeijing.com.cn/article/47Qoa2XKR8r",
+            "https://www.beijing.gov.cn/fwcj/calendar/bwgzl/6623ee3f81e5641581784f3b.html"
+          ]
+        },
+        {
+          "station": "颐和园西门站",
+          "lines": [
+            "西郊线"
+          ],
+          "gate": "西门",
+          "note": "从西门一侧入园。",
+          "sources": [
+            "https://jtw.beijing.gov.cn/xxgk/xwfbh/201912/t20191209_1007565.html"
+          ]
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line4/202206/t20220623_2750049.html"
+      ]
+    },
+    "yuanmingyuan": {
+      "station": "圆明园站", "lines": ["地铁4号线"], "gate": "南门", "note": "从遗址公园南侧入园。",
+      "alternatives": [
+        {
+          "station": "圆明园东门站",
+          "lines": [
+            "公交"
+          ],
+          "gate": "东门",
+          "note": "可查询 614、320 或 982 路至圆明园东门。",
+          "sources": [
+            "https://yllhj.beijing.gov.cn/ztxx/cy/scgy/202610/t20261016_4904566.shtml"
+          ]
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line4/202206/t20220624_2750339.html"
+      ]
+    },
+    "xiangshan": {
+      "station": "香山站", "lines": ["西郊线"], "note": "下车后还需步行至景区入口。",
+      "sources": [
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/202305/t20230505_3087852.html"
+      ]
+    },
+    "zhiwuyuan": {
+      "station": "国家植物园站", "lines": ["西郊线"], "note": "留意南园与北园的入口区别。",
+      "sources": [
+        "https://gzw.beijing.gov.cn/yggq/qydt/202503/t20250318_4036903.html",
+        "https://korean.beijing.gov.cn/specials/parktours/guidevisitors/nationalbotanicalgarden/"
+      ]
+    },
+    "aolinpike": {
+      "station": "奥林匹克公园站", "lines": ["地铁8号线", "地铁15号线"], "note": "适合前往中心区，场馆分布较散。",
+      "sources": [
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202308/t20230831_3238766.html"
+      ]
+    },
+    "niaochao": {
+      "station": "奥体中心站", "lines": ["地铁8号线"], "note": "步行至国家体育场，活动日确认入口和运营调整。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line8/202206/t20220624_2750396.html"
+      ]
+    },
+    "shuilifang": {
+      "station": "奥体中心站", "lines": ["地铁8号线"], "note": "步行至国家游泳中心，留出园区内步行时间。",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line8/202206/t20220624_2750393.html"
+      ]
+    },
+    "sanlitun": {
+      "station": "工人体育场站", "lines": ["地铁3号线", "地铁17号线"], "note": "步行到三里屯商圈，比赛日留意车站公告。",
+      "sources": [
+        "https://english.beijing.gov.cn/latest/news/202412/t20241215_3965666.html",
+        "https://zdb.beijing.gov.cn/dgxx/djgz/202503/t20250326_4045266.html"
+      ]
+    },
+    "chaoyangpark": {
+      "station": "朝阳公园站", "lines": ["地铁14号线"], "note": "园区较大，出站后需按约定的门区继续步行。",
+      "alternatives": [
+        {
+          "station": "枣营站",
+          "lines": [
+            "地铁14号线"
+          ],
+          "gate": "西二门",
+          "note": "从公园西侧步行到约定的西二门附近。",
+          "sources": [
+            "https://www.visitbeijing.com.cn/article/47Qkj4Oo1us"
+          ]
+        }
+      ],
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/landmarksalongthesubwaylines/line14/202206/t20220624_2750431.html"
+      ]
+    },
+    "badaling": {
+      "station": "八达岭长城站", "lines": ["高铁"], "note": "可从北京北站或清河站出发，车次及余票请查铁路 12306。",
+      "sources": [
+        "https://jtgl.beijing.gov.cn/jgj/jgxx/94246/95332/543364982/index.html"
+      ]
+    },
+    "mutianyu": {
+      "station": "慕田峪环岛站", "lines": ["公交H23路"], "note": "从东直门枢纽乘 916 快至怀柔北大街，换乘 H23 路。下车后步行前往景区售票处，登城另留时间。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202404/t20240403_3609045.html",
+        "https://www.beijing.gov.cn/fwcj/calendar/tyss/6a99264888f81c019f703cf1.html"
+      ]
+    },
+    "mingtombs": {
+      "station": "定陵站", "lines": ["公交872路"], "note": "从德胜门方向前往定陵。多座陵寝分散，换景点要另留交通时间。",
+      "sources": [
+        "https://s.visitbeijing.com.cn/line/232",
+        "https://s.visitbeijing.com.cn/attraction/101416"
+      ]
+    },
+    "juyongguan": {
+      "station": "居庸关长城站", "lines": ["公交879路", "公交919路"], "note": "可从南口换乘，行前核对班次和停靠站。",
+      "sources": [
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202203/t20220321_2634811.html",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260326_4566634.html"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#A03525"
+backgroundColor = "#FAF9F5"
+secondaryBackgroundColor = "#F1EFE9"
+textColor = "#202E2D"
+baseRadius = "medium"
+
+[server]
+enableStaticServing = true
